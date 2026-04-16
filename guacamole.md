@@ -1,7 +1,7 @@
 # Guacamole
 ## Ingredients
 * avoacado
-* lime
+* lemon
 * salt
 ## Instructions
 
